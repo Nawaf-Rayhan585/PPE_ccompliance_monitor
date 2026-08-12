@@ -1,0 +1,11 @@
+services:
+  ppe-monitor:
+    build: .
+    ports:
+      - "8501:8501"
+    environment:
+      - MODEL_PATH=${MODEL_PATH:-/models/ppe.pt}
+      - DEFAULT_CONFIDENCE=${DEFAULT_CONFIDENCE:-0.50}
+      - FRAME_SKIP=${FRAME_SKIP:-2}
+    volumes:
+      - ./models:/models
