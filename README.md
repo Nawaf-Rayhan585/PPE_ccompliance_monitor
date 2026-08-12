@@ -1,5 +1,8 @@
 # AI PPE Compliance Monitor
 
+<img width="1806" height="1016" alt="image" src="https://github.com/user-attachments/assets/7130849e-36e7-4a59-a3cb-ccd4d7a3fa4a" />
+
+
 Small, reusable computer-vision demo that detects PPE compliance (hardhat,
 safety vest) in images and videos using a pretrained Ultralytics YOLO model.
 
