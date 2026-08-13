@@ -196,3 +196,9 @@ st.caption(
     "This is a demo system using a pretrained YOLO model. Detections are not 100% accurate. "
     "Uncertain associations are marked UNKNOWN rather than a false violation."
 )
+
+
+
+
+
+# Made by Nawaf Rayhan
